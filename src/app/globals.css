@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-page: #f8fafc;
+    --text-page: #0f172a;
+    --card-bg: #ffffff;
+    --card-border: #e2e8f0;
+  }
+
+  .dark {
+    --bg-page: #09090b;
+    --text-page: #f4f4f5;
+    --card-bg: #18181b;
+    --card-border: #27272a;
+  }
+}
+
+/* Smooth transition between dark & light themes */
+html, body {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
