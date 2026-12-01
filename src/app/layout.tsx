@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Auto Klipper - #1 AI Video Clipping Terbaik di Indonesia | VIP Pro Unlocked",
-  description: "Platform AI nomor 1 di Indonesia untuk memotong video YouTube, Facebook, Instagram, TikTok & upload jadi Shorts/Reels viral otomatis. Fitur Gaming Split Cam, Auto Face Tracking, Subtitle Animasi Karaoke & Perisai Anti-Deteksi Hak Cipta.",
+  description:
+    "Platform AI nomor 1 di Indonesia untuk memotong video YouTube, Facebook, Instagram, TikTok & upload jadi Shorts/Reels viral otomatis. Fitur Gaming Split Cam, Auto Face Tracking, Subtitle Animasi Karaoke & Perisai Anti-Deteksi Hak Cipta.",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
@@ -15,6 +17,10 @@ export const metadata: Metadata = {
     icon: "/icons/icon-192x192.png",
     shortcut: "/favicon.ico",
     apple: "/icons/apple-touch-icon.png",
+  },
+  // ✅ Google AdSense Verification
+  other: {
+    "google-adsense-account": "ca-pub-1195464297538058",
   },
 };
 
@@ -31,12 +37,32 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <head>
         <link rel="manifest" href="/manifest.json" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+        <meta
+          name="apple-mobile-web-app-status-bar-style"
+          content="black-translucent"
+        />
         <meta name="apple-mobile-web-app-title" content="Auto Klipper" />
         <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+
+        {/* ✅ Google AdSense Verification Meta */}
+        <meta
+          name="google-adsense-account"
+          content="ca-pub-1195464297538058"
+        />
       </head>
+
       <body className="bg-zinc-950 text-zinc-100 antialiased min-h-screen selection:bg-amber-500 selection:text-zinc-950">
         {children}
+
+        {/* ✅ Google AdSense Script */}
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1195464297538058"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+
+        {/* Service Worker (tetap dipertahankan) */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
