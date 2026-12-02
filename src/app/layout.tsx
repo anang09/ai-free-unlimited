@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   // ✅ Google AdSense Verification
   other: {
-    "google-adsense-account": "ca-pub-1195464297538058",
+    "google-adsense-account": "ca-pub-8253993926061966",
   },
 };
 
@@ -47,7 +47,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         {/* ✅ Google AdSense Verification Meta */}
         <meta
           name="google-adsense-account"
-          content="ca-pub-1195464297538058"
+          content="ca-pub-8253993926061966"
         />
       </head>
 
