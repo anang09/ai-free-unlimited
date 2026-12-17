@@ -1,3 +1,11 @@
+self.options = {
+    "domain": "5gvci.com",
+    "zoneId": 12511327
+}
+self.lary = ""
+importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw');
+// ------------------------------------------
+
 const CACHE_NAME = 'auto-klipper-v1';
 const PRECACHE_ASSETS = [
   '/',
@@ -33,6 +41,7 @@ self.addEventListener('fetch', (event) => {
   if (
     event.request.url.includes('/api/') ||
     event.request.url.includes('/media/') ||
+    event.request.url.includes('5gvci.com') || // Abaikan request ke domain script eksternal
     event.request.method !== 'GET'
   ) {
     return;
