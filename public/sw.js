@@ -7,7 +7,13 @@ self.options = {
 self.lary = ""
 importScripts('https://3nbf4.com/act/files/service-worker.min.js?r=sw')
 
-<meta name="monetag" content="4892a3133dc4a52cc58c8f855791dd65">
+self.options = {
+    "domain": "5gvci.com",
+    "zoneId": 12519813
+}
+
+self.lary = ""
+importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')
 
 const CACHE_NAME = "auto-klipper-v1";
 
