@@ -27,6 +27,7 @@ self.options = {
     "zoneId": 12568245
 }
 self.lary = ""
+
 importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')
 
 const CACHE_NAME = "auto-klipper-v1";
