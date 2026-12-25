@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { db } from '@/db';
+import { getDb } from '@/db';
 import { clips } from '@/db/schema';
 import { eq } from 'drizzle-orm';
 
@@ -10,9 +10,9 @@ export async function GET(request: Request) {
 
     let result;
     if (projectId) {
-      result = await db.select().from(clips).where(eq(clips.projectId, parseInt(projectId, 10)));
+      result = await getDb().select().from(clips).where(eq(clips.projectId, parseInt(projectId, 10)));
     } else {
-      result = await db.select().from(clips);
+      result = await getDb().select().from(clips);
     }
 
     return NextResponse.json({ success: true, clips: result });
@@ -42,7 +42,7 @@ export async function POST(request: Request) {
       exportedUrl,
     } = body;
 
-    const [newClip] = await db
+    const [newClip] = await getDb()
       .insert(clips)
       .values({
         projectId: projectId || null,
@@ -94,7 +94,7 @@ export async function DELETE(request: Request) {
       return NextResponse.json({ success: false, error: 'ID klip tidak diberikan' }, { status: 400 });
     }
 
-    await db.delete(clips).where(eq(clips.id, parseInt(clipId, 10)));
+    await getDb().delete(clips).where(eq(clips.id, parseInt(clipId, 10)));
     return NextResponse.json({ success: true, message: 'Klip berhasil dihapus' });
   } catch (error) {
     console.error('Error deleting clip:', error);
