@@ -18,9 +18,7 @@ export const metadata: Metadata = {
     shortcut: "/favicon.ico",
     apple: "/icons/apple-touch-icon.png",
   },
-  // ✅ Google AdSense Verification
-  other: {
-    "google-adsense-account": "ca-pub-8253993926061966",
+  
   },
 };
 
